@@ -142,6 +142,6 @@ app.post("/search", async function(req, res) {
     }
 });
 
-app.listen(process.env.PORT || 3000, function() {
+app.listen(process.env.PORT || 3000, "0.0.0.0", function() {
     console.log("Server has started successfully");
 });
